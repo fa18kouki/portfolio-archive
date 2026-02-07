@@ -1,0 +1,323 @@
+@charset "UTF-8";
+
+/* ページタイトル */
+.page-title {
+  font-size: 26px;
+  font-weight: bold;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+/* セクションタイトル */
+.section-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* パンくずリスト */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.breadcrumb li {
+  font-size: 14px;
+  margin-right: 3px;
+}
+
+.main-content {
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 40px;
+}
+
+/* メインイメージ */
+.img-area {
+  display: flex;
+  margin-bottom: 60px;
+}
+.img-area .img-main {
+  max-width: 750px;
+  margin-right: 20px;
+}
+.img-area .img-main img {
+  border-radius: 10px;
+}
+.img-area .img-sub {
+  max-width: 250px;
+}
+.img-area .img-sub img {
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+.img-area .img-sub img:last-child {
+  margin-bottom: 0;
+}
+
+/* 特徴 */
+.feature {
+  margin-bottom: 60px;
+}
+.feature .feature-list li {
+  list-style-type: square;
+  margin: 0 0 5px 20px;
+}
+
+/* 設備 */
+.facility {
+  margin-bottom: 60px;
+}
+.facility .facility-list {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.facility .facility-list li {
+  border: solid 1px #ccc;
+  font-size: 14px;
+  line-height: 1;
+  padding: 5px 10px;
+  margin: 0 10px 10px 0;
+}
+.facility .facility-list li:last-child {
+  margin-right: 0;
+}
+
+/* 予約入力 */
+.entry-area {
+  border: solid 1px #ccc;
+  border-radius: 20px;
+  padding: 40px;
+}
+.entry-area .entry-title {
+  border-left: solid 3px #222;
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 1;
+  padding-left: 15px;
+  margin-bottom: 30px;
+}
+.entry-area .required {
+  color: #f00;
+  font-weight: normal;
+  margin-left: 5px;
+}
+.entry-area .plan {
+  margin-bottom: 60px;
+}
+.entry-area .plan .plan-list {
+  display: flex;
+}
+.entry-area .plan .plan-list li {
+  width: 31%;
+  border: solid 2px #ccc;
+  border-radius: 20px;
+  cursor: pointer;
+  padding: 40px 20px;
+  margin-right: 3.5%;
+}
+.entry-area .plan .plan-list li:last-child {
+  margin-right: 0;
+}
+.entry-area .plan .plan-list li .name {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  text-align: center;
+}
+.entry-area .plan .plan-list li .price {
+  font-size: 28px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+.entry-area .plan .plan-list li .description {
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+.entry-area .plan .plan-list li .note {
+  font-size: 14px;
+}
+.entry-area .plan .plan-list li.active {
+  border: solid 2px #21A0E1;
+}
+.entry-area .reservation-date {
+  margin-bottom: 60px;
+}
+.entry-area .reservation-time {
+  margin-bottom: 60px;
+}
+.entry-area .reservation-time .flex {
+  display: flex;
+  align-items: flex-end;
+}
+.entry-area .reservation-time .flex .selectbox {
+  width: 100%;
+  max-width: 300px;
+}
+.entry-area .reservation-time .flex .selectbox p {
+  font-size: 14px;
+}
+.entry-area .reservation-time .flex span {
+  margin: 15px;
+}
+.entry-area .option {
+  margin-bottom: 60px;
+}
+.entry-area .option .option-list {
+  display: flex;
+  flex-wrap: wrap;
+}
+.entry-area .option .option-list li {
+  width: 18%;
+  border: solid 2px #ccc;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-right: 2.5%;
+  text-align: center;
+}
+.entry-area .option .option-list li:last-child {
+  margin-right: 0;
+}
+.entry-area .option .option-list li img {
+  border-radius: 8px 8px 0 0;
+  margin-bottom: 20px;
+}
+.entry-area .option .option-list li .name {
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+.entry-area .option .option-list li .price {
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+.entry-area .option .option-list li.active {
+  border: solid 2px #21A0E1;
+}
+.entry-area select {
+  width: 100%;
+  max-width: 300px;
+  height: 60px;
+  border: solid 1px #ccc;
+  color: #222;
+  padding: 0 10px;
+}
+.entry-area .btn {
+  max-width: 400px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #21A0E1;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0 auto;
+}
+
+/*-------------------------------------------
+SP
+-------------------------------------------*/
+@media screen and (max-width: 767px) {
+  .page-title {
+    font-size: 20px;
+  }
+  .section-title {
+    font-size: 18px;
+  }
+  .main-content {
+    padding: 30px 15px;
+  }
+
+  /* メインイメージ */
+  .img-area {
+    flex-direction: column;
+    margin-bottom: 40px;
+  }
+  .img-area .img-sub {
+    max-width: 100%;
+  }
+  .img-area .img-sub img {
+    margin-bottom: 15px;
+  }
+  .img-area .img-main {
+    max-width: 100%;
+    margin: 0 0 15px 0;
+  }
+
+  /* 特徴 */
+  .feature {
+    margin-bottom: 40px;
+  }
+
+  /* 設備 */
+  .facility {
+    margin-bottom: 40px;
+  }
+
+  /* 予約入力 */
+  .entry-area {
+    border: none;
+    padding: 0;
+  }
+  .entry-area .entry-title {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+  .entry-area .plan {
+    margin-bottom: 40px;
+  }
+  .entry-area .plan .plan-list {
+    flex-direction: column;
+  }
+  .entry-area .plan .plan-list li {
+    width: 100%;
+    padding: 20px;
+    margin: 0 0 15px 0;
+  }
+  .entry-area .plan .plan-list li:last-child {
+    margin-bottom: 0;
+  }
+  .entry-area .plan .plan-list li .name {
+    margin-bottom: 10px;
+  }
+  .entry-area .plan .plan-list li .price {
+    margin-bottom: 10px;
+  }
+  .entry-area .plan .plan-list li .description {
+    margin-bottom: 10px;
+  }
+  .entry-area .reservation-date {
+    margin-bottom: 40px;
+  }
+  .entry-area .reservation-time {
+    margin-bottom: 40px;
+  }
+  .entry-area .option {
+    margin-bottom: 20px;
+  }
+  .entry-area .option .option-list li {
+    width: 48%;
+    margin: 0 4% 4% 0;
+  }
+  .entry-area .option .option-list li:nth-child(2n) {
+    margin-right: 0;
+  }
+  .entry-area .option .option-list li img {
+    margin-bottom: 10px;
+  }
+  .entry-area .option .option-list li .name {
+    font-size: 14px;
+    padding: 0 2px;
+  }
+  .entry-area .option .option-list li .price {
+    font-size: 14px;
+    padding: 0 2px;
+    margin-bottom: 10px;
+  }
+  .entry-area select {
+    height: 40px;
+  }
+}

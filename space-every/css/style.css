@@ -1,0 +1,389 @@
+@charset "UTF-8";
+
+html {
+  font-size: 100%;
+}
+body {
+  background-color: #FFF1E1;
+  color: #222;
+  font-family: "游ゴシック体", YuGothic, "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
+}
+img {
+  max-width: 100%;
+  vertical-align: bottom;
+}
+li {
+  list-style: none;
+}
+a {
+  color: #222;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+a:hover {
+  opacity: 0.7;
+}
+main {
+  max-width: 1130px;
+  padding: 0 15px;
+  padding-top: 150px;
+  margin: 0 auto 40px auto;
+}
+
+.coming-soon {
+  position: relative;
+}
+.coming-soon > a {
+  pointer-events: none;
+}
+.coming-soon > span {
+  color: #2A82B1;
+  font-size: 24px;
+  font-weight: bold;
+  transform: rotate(-5deg);
+  text-shadow: -1px -1px 0 #fff, -1px 0 0 #fff, -1px 1px 0 #fff, 0 -1px 0 #fff, 0 1px 0 #fff, 1px -1px 0 #fff, 1px 0 0 #fff, 1px 1px 0 #fff;
+  position: absolute;
+  top: 32%;
+  left: 0;
+  right: 0;
+  text-align: center;
+}
+
+/*-------------------------------------------
+header
+-------------------------------------------*/
+#header {
+  width: 100%;
+  max-width: 1130px;
+  padding: 0 15px;
+  margin: 0 auto;
+  position: fixed;
+  top: 20px;
+  left: 0;
+  right: 0;
+  z-index: 10;
+}
+#header .inner {
+  width: 100%;
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 5px 5px 10px rgba(65, 67, 74, 0.3);
+  padding: 20px 40px;
+}
+#header .inner .flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#header .logo {
+  display: inline-block;
+}
+#header .logo a {
+  display: block;
+  line-height: 1px;
+}
+#header .logo span {
+  display: block;
+  font-size: 14px;
+  font-weight: normal;
+  line-height: 1.4;
+  margin-top: 5px;
+}
+#header .menu {
+  padding-top: 40px;
+  display: none;
+}
+#header .menu ul {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+#header .menu ul li {
+  width: 23.5%;
+  font-weight: bold;
+  margin: 0 2% 3% 0;
+}
+#header .menu ul li img {
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+#header .menu ul li:nth-child(4n) {
+  margin-right: 0;
+}
+#header .menu ul li.top {
+  height: 60px;
+  border: solid 3px #21A0E1;
+  border-radius: 100px;
+  font-size: 18px;
+  font-weight: bold;
+  position: relative;
+}
+#header .menu ul li.top::before {
+  content: "";
+  width: 30px;
+  height: 30px;
+  background-color: #21A0E1;
+  border-radius: 50%;
+  position: absolute;
+  top: 12px;
+  left: 12px;
+}
+#header .menu ul li.top::after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-top: solid 3px #fff;
+  border-left: solid 3px #fff;
+  transform: rotate(-45deg);
+  position: absolute;
+  top: 23px;
+  left: 23px;
+}
+#header .menu ul li.top a {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #21A0E1;
+}
+#header .menu .coming-soon > span {
+  font-size: 24px;
+  top: 32%;
+}
+#header .hamburger {
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  position: absolute;
+  right: 55px;
+}
+#header .hamburger span {
+  width: 50px;
+  height: 4px;
+  background-color: #222;
+  border-radius: 100px;
+  display: block;
+  position: absolute;
+}
+#header .hamburger span:nth-child(1) {
+  top: 7px;
+}
+#header .hamburger span:nth-child(2) {
+  top: 24px;
+}
+#header .hamburger span:nth-child(3) {
+  top: 41px;
+}
+#header.open .hamburger span:nth-child(1) {
+  top: 24px;
+  transform: rotate(-45deg);
+}
+#header.open .hamburger span:nth-child(2),
+#header.open .hamburger span:nth-child(3) {
+  top: 24px;
+  transform: rotate(45deg);
+}
+#header.open .menu {
+  display: block;
+}
+
+/*-------------------------------------------
+footer
+-------------------------------------------*/
+#footer {
+  width: 100%;
+  max-width: 1130px;
+  padding: 0 15px 20px 15px;
+  margin: 0 auto;
+}
+#footer .footer-box {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 5px 5px 10px rgba(65, 67, 74, 0.3);
+  padding: 20px 1% 20px 3.5%;
+  margin-bottom: 40px;
+}
+#footer .footer-box .logo-area {
+  width: 30%;
+  margin-right: 5%;
+}
+#footer .footer-box .logo-area .logo {
+  max-width: 200px;
+  display: block;
+  margin-bottom: 10px;
+}
+#footer .footer-box .logo-area .sns {
+  display: flex;
+  align-items: center;
+}
+#footer .footer-box .logo-area .sns li {
+  margin-right: 10px;
+}
+#footer .footer-box .logo-area .sns li:last-child {
+  margin-right: 0;
+}
+#footer .footer-box .menu {
+  width: 54%;
+  column-count: 3;
+  margin-left: 11%;
+}
+#footer .footer-box .menu li {
+  font-size: 14px;
+  margin-bottom: 2px;
+}
+#footer .footer-box .menu .coming-soon > span {
+  font-size: 18px;
+  top: -35%;
+  left: 2%;
+  right: auto;
+  text-align: left;
+}
+#footer .footer-menu {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+#footer .footer-menu li {
+  border-right: solid 1px #222;
+  font-size: 14px;
+  padding-right: 15px;
+  margin-right: 15px;
+}
+#footer .footer-menu li:last-child {
+  border-right: none;
+  padding-right: 0;
+  margin-right: 0;
+}
+#footer .copyright {
+  font-size: 12px;
+  text-align: center;
+}
+
+/*-------------------------------------------
+レスポンシブ
+-------------------------------------------*/
+@media screen and (max-width: 980px) {
+  #header .menu ul li {
+    width: 31%;
+    font-weight: bold;
+    margin: 0 3.5% 3% 0;
+  }
+  #header .menu ul li:nth-child(3n) {
+    margin-right: 0;
+  }
+  #header .menu ul li:nth-child(4n) {
+    margin-right: 3.5%;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  main {
+    padding-top: 100px;
+    margin: 0 auto 20px auto;
+  }
+
+  /*-------------------------------------------
+  header
+  -------------------------------------------*/
+  #header {
+    top: 15px;
+  }
+  #header .inner {
+    padding: 10px 15px;
+  }
+  #header .logo {
+    max-width: 200px;
+  }
+  #header .logo span {
+    font-size: 10px;
+  }
+  #header .menu {
+    padding-top: 20px;
+  }
+  #header .menu ul li {
+    width: 48%;
+    font-weight: bold;
+    margin: 0 4% 20px 0;
+  }
+  #header .menu ul li p {
+    font-size: 14px;
+  }
+  #header .menu ul li:nth-child(3n) {
+    margin-right: 4%;
+  }
+  #header .menu ul li:nth-child(2n) {
+    margin-right: 0;
+  }
+  #header .menu ul li.top {
+    font-size: 14px;
+  }
+  #header .menu ul li.top::before,
+  #header .menu ul li.top::after {
+    content: none;
+  }
+  #header .menu .coming-soon > span {
+    font-size: 18px;
+    top: 26%;
+  }
+
+  #header .hamburger {
+    width: 35px;
+    height: 35px;
+    right: 35px;
+  }
+  #header .hamburger span {
+    width: 35px;
+  }
+  #header .hamburger span:nth-child(1) {
+    top: 5px;
+  }
+  #header .hamburger span:nth-child(2) {
+    top: 16px;
+  }
+  #header .hamburger span:nth-child(3) {
+    top: 27px;
+  }
+  #header.open .hamburger span:nth-child(1) {
+    top: 15px;
+  }
+  #header.open .hamburger span:nth-child(2),
+  #header.open .hamburger span:nth-child(3) {
+    top: 15px;
+  }
+  #header.open .inner {
+    height: 97vh;
+    overflow-y: auto;
+  }
+
+  /*-------------------------------------------
+  footer
+  -------------------------------------------*/
+  #footer .footer-box {
+    flex-direction: column;
+    padding: 20px;
+  }
+  #footer .footer-box .logo-area {
+    width: 100%;
+    margin: 0 0 20px 0;
+  }
+  #footer .footer-box .menu {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    column-count: auto;
+    margin-left: 0;
+  }
+  #footer .footer-box .menu li {
+    width: 50%;
+    margin-bottom: 5px;
+  }
+  #footer .footer-menu li {
+    margin-bottom: 5px;
+  }
+}

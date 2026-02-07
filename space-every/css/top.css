@@ -1,0 +1,276 @@
+@charset "UTF-8";
+
+/*-------------------------------------------
+header
+-------------------------------------------*/
+#header {
+  animation-name: slideheaderAnime;
+  animation-duration: 0.8s;
+  animation-delay: 2.3s;
+  animation-fill-mode: forwards;
+  opacity: 0;
+}
+@keyframes slideheaderAnime {
+  0% {
+    opacity: 0;
+    transform: translateY(-100px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/*-------------------------------------------
+Main
+-------------------------------------------*/
+.map {
+  position: relative;
+}
+.map .map-img {
+  animation-name: fadeInAnime;
+  animation-duration: 3s;
+  animation-fill-mode: forwards;
+  opacity: 0;
+}
+.map .map-img img {
+  border-radius: 20px;
+}
+@keyframes fadeInAnime {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+.map .pin {
+  max-width: 37px;
+  width: 3.5vw;
+}
+.map .room {
+  animation: slideAnime 0.2s linear 1.8s forwards, floatAnime 1.6s linear 1s infinite alternate;
+  will-change: transform;
+  backface-visibility: hidden;
+  opacity: 0;
+}
+@keyframes slideAnime {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes floatAnime {
+  0% {
+    transform: translateY(0);
+  }
+  20% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  80% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+.map .pop {
+  width: 100%;
+  max-width: 200px;
+  background-color: #fff;
+  border: solid 2px #21A0E1;
+  border-radius: 10px;
+}
+.map .pop .name {
+  font-size: 18px;
+  font-weight: bold;
+  padding: 20px 0;
+  text-align: center;
+}
+.map .pop .text {
+  background-color: #21A0E1;
+  color: #fff;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 5px;
+  text-align: center;
+}
+
+/* room-a */
+.map .room-a {
+  position: absolute;
+  top: 13%;
+  left: 25%;
+  padding: 0 3% 4% 4%;
+}
+.map .room-a:hover ~ .pop-room-a {
+  display: block;
+}
+.map .pop-room-a {
+  display: none;
+  position: absolute;
+  top: 23%;
+  left: 22%;
+}
+.map .pop-room-a:hover {
+  display: block;
+  opacity: 0.9;
+}
+
+/* room-b */
+.map .room-b {
+  position: absolute;
+  top: 28%;
+  left: 52%;
+  padding: 0 5% 5% 5%;
+}
+.map .room-b:hover ~ .pop-room-b {
+  display: block;
+}
+.map .pop-room-b {
+  display: none;
+  position: absolute;
+  top: 38%;
+  left: 50%;
+}
+.map .pop-room-b:hover {
+  display: block;
+  opacity: 0.9;
+}
+
+/* room-c */
+.map .room-c {
+  position: absolute;
+  top: 38%;
+  left: 82%;
+  padding: 1% 4% 5% 4%;
+}
+.map .room-c:hover ~ .pop-room-c {
+  display: block;
+}
+.map .pop-room-c {
+  display: none;
+  position: absolute;
+  top: 50%;
+  right: 3%;
+}
+.map .pop-room-c:hover {
+  display: block;
+  opacity: 0.9;
+}
+
+/* room-d */
+.map .room-d {
+  position: absolute;
+  top: 61%;
+  left: 34%;
+  padding: 1% 6% 5% 5%;
+}
+.map .room-d:hover ~ .pop-room-d {
+  display: block;
+}
+.map .pop-room-d {
+  display: none;
+  position: absolute;
+  top: 74%;
+  left: 31%;
+}
+.map .pop-room-d:hover {
+  display: block;
+  opacity: 0.9;
+}
+
+/* room-e */
+.map .room-e {
+  position: absolute;
+  top: 78%;
+  left: 64%;
+  padding: 0 4% 4% 4%;
+}
+.map .room-e:hover ~ .pop-room-e {
+  display: block;
+}
+.map .pop-room-e {
+  display: none;
+  position: absolute;
+  top: 88%;
+  left: 60%;
+}
+.map .pop-room-e:hover {
+  display: block;
+  opacity: 0.9;
+}
+
+/*-------------------------------------------
+footer
+-------------------------------------------*/
+#footer {
+  animation-name: slidefooterAnime;
+  animation-duration: 0.8s;
+  animation-delay: 2.3s;
+  animation-fill-mode: forwards;
+  opacity: 0;
+}
+@keyframes slidefooterAnime {
+  0% {
+    opacity: 0;
+    transform: translateY(100px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media screen and (max-width: 767px) {
+  /*-------------------------------------------
+  Main
+  -------------------------------------------*/
+  .map .pin {
+    width: 5.5vw;
+  }
+  .map .room-a {
+    top: 11%;
+    left: 3%;
+    padding: 0 5% 5% 5%;
+  }
+  .map .room-b {
+    top: 27%;
+    left: 40%;
+    padding: 0 7% 7% 7%;
+  }
+  .map .room-c {
+    top: 38%;
+    left: 82%;
+    padding: 0 5% 7% 5%;
+  }
+  .map .room-d {
+    top: 61%;
+    left: 16%;
+    padding: 0 7% 7% 7%;
+  }
+  .map .room-e {
+    top: 77%;
+    left: 57%;
+    padding: 0 5% 6% 5%;
+  }
+  .map .room-a:hover ~ .pop-room-a,
+  .map .room-b:hover ~ .pop-room-b,
+  .map .room-c:hover ~ .pop-room-c,
+  .map .room-d:hover ~ .pop-room-d,
+  .map .room-e:hover ~ .pop-room-e,
+  .map .pop-room-a:hover,
+  .map .pop-room-b:hover,
+  .map .pop-room-c:hover,
+  .map .pop-room-d:hover,
+  .map .pop-room-e:hover {
+    display: none;
+  }
+}

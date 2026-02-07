@@ -1,0 +1,560 @@
+@charset "UTF-8";
+
+html {
+  font-size: 100%;
+}
+body {
+  background-color: #fff;
+  color: #333;
+  font-family: "游ゴシック体", YuGothic, "游ゴシック Medium", "Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
+}
+a {
+  color: #333;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+a:hover {
+  opacity: 0.6;
+}
+img {
+  max-width: 100%;
+  vertical-align: bottom;
+}
+
+/*-------------------------------------------
+Loading
+-------------------------------------------*/
+.loading {
+  width: 100%;
+  height: 100%;
+  background-color: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+}
+.loading img {
+  max-width: 160px;
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  display: none;
+}
+
+/*-------------------------------------------
+アニメーション
+-------------------------------------------*/
+.swing {
+  animation: swing 3s ease infinite;
+}
+@keyframes swing {
+  0% {
+      transform: rotate(0);
+  }
+  10%{
+      transform: rotate(2deg);
+  }
+  20%{
+      transform: rotate(-2deg);
+  }
+  30%{
+      transform: rotate(2deg);
+  }
+  40%{
+      transform: rotate(-2deg);
+  }
+  50%{
+      transform: rotate(0);
+  }
+}
+
+/*-------------------------------------------
+Header
+-------------------------------------------*/
+#header {
+  background: #fff url("../img/header-bg.png");
+  background-size: 50px;
+  text-align: center;
+}
+#header .mv {
+  position: relative;
+}
+#header .mv .slider-mv {
+  margin-bottom: 128px;
+}
+#header .mv .icon-honey-l {
+  max-width: 200px;
+  position: absolute;
+  top: 92%;
+  left: 22%;
+  z-index: 10;
+}
+#header .mv .icon-honey-r {
+  max-width: 200px;
+  position: absolute;
+  top: 108%;
+  right: 15%;
+  z-index: 10;
+}
+#header .logo {
+  margin: 0 auto 50px auto;
+}
+#header .text {
+  margin: 0 auto 15px auto;
+}
+#header .since {
+  margin-bottom: 60px;
+}
+#header .icon-flower img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+/*-------------------------------------------
+Main
+-------------------------------------------*/
+.section-title {
+  font-weight: normal;
+  text-align: center;
+}
+.section-title .ja {
+  display: block;
+  font-size: 24px;
+}
+.section-title .en {
+  display: block;
+  font-size: 11px;
+}
+
+/* Product */
+#product {
+  background-color: #fff;
+  padding: 120px 0 80px 0;
+}
+#product .inner {
+  max-width: 1140px;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+#product .section-title {
+  margin: -240px 0 40px 0;
+}
+#product .icon-honey-l {
+  max-width: 200px;
+  margin: 0 auto -30px auto;
+}
+#product .text {
+  font-size: 13px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+#product .content {
+  max-width: 900px;
+  padding: 0 90px;
+  margin: 0 auto;
+}
+#product .content .item {
+  display: flex;
+  margin-bottom: 40px;
+}
+#product .content .item:nth-child(even) {
+  flex-direction: row-reverse;
+}
+#product .content .item .img {
+  max-width: 360px;
+}
+#product .content .item:nth-child(odd) .img {
+  margin-right: 50px;
+}
+#product .content .item:nth-child(even) .img {
+  margin-left: 50px;
+}
+#product .content .item .detail .title {
+  font-size: 17px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+#product .content .item .detail .description {
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+#product .content .item .detail .price {
+  font-size: 13px;
+}
+#product .content .note {
+  font-size: 12px;
+  text-indent: -1em;
+  padding-left: 1em;
+}
+#product .icon-leaf-r {
+  margin-top: -170px;
+  text-align: right;
+}
+
+/* Recommendation */
+#recommendation {
+  background-color: #F1FBFF;
+  padding-bottom: 80px;
+}
+#recommendation .icon-honey-r {
+  max-width: 200px;
+  margin: -28% auto 30px auto;
+}
+#recommendation .section-title {
+  margin-bottom: 25px;
+}
+#recommendation .slider-recommendation {
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+#recommendation .slider-recommendation .item {
+  max-width: 250px;
+  margin-right: 20px;
+}
+#recommendation .slider-recommendation .item:nth-child(1) {
+  margin-top: 225px;
+}
+#recommendation .slider-recommendation .item:nth-child(2) {
+  margin-top: 150px;
+}
+#recommendation .slider-recommendation .item:nth-child(3) {
+  margin-top: 75px;
+}
+#recommendation .slider-recommendation .item:nth-child(4) {
+  margin-right: 0;
+}
+#recommendation .slider-recommendation .item .img {
+  margin-bottom: 15px;
+}
+#recommendation .slider-recommendation .item .title {
+  font-size: 17px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+#recommendation .slider-recommendation .item .description {
+  font-size: 13px;
+}
+
+/* Parallax */
+.parallax .bg-img {
+  background: 0;
+  color: #fff;
+  font-size: 14px;
+  line-height: 2.8;
+  padding-top: 600px;
+  position: relative;
+}
+.parallax .bg-img p {
+  position: absolute;
+  left: 5%;
+  bottom: 8%;
+}
+.parallax .bg-img::before {
+  content: "";
+  width: 100%;
+  height: 100vh;
+  background: url(../img/bg-img.jpg) no-repeat center / cover;
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: -1;
+  display: block;
+}
+
+/* Process */
+#process {
+  background-color: #fff;
+  padding-bottom: 120px;
+  margin-top: -1px;
+}
+#process .icon-honey-l {
+  max-width: 200px;
+  margin: 0 auto 30px auto;
+}
+#process .section-title {
+  margin-bottom: 70px;
+}
+#process .item {
+  max-width: 1000px;
+  display: flex;
+  margin: 0 auto;
+}
+#process .item:nth-child(even) {
+  flex-direction: row-reverse;
+}
+#process .item .img {
+  width: 50%;
+}
+#process .item .text {
+  width: 50%;
+  padding: 20px;
+}
+#process .item .text .title {
+  font-size: 17px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+#process .item .text .description {
+  font-size: 13px;
+  line-height: 2;
+  text-align: justify;
+}
+
+/* Contact */
+#contact {
+  background-color: #fff;
+  padding-bottom: 180px;
+  margin-top: -1px;
+}
+#contact .icon-honey-r {
+  max-width: 200px;
+  margin: 0 auto 30px auto;
+}
+#contact .section-title {
+  margin-bottom: 50px;
+}
+#contact .content {
+  max-width: 420px;
+  font-size: 14px;
+  line-height: 2;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+#contact .content .text {
+  margin-bottom: 40px;
+}
+#contact .content dl {
+  display: flex;
+  flex-wrap: wrap;
+}
+#contact .content dt {
+  width: 20%;
+}
+#contact .content dd {
+  width: 80%;
+}
+
+/*-------------------------------------------
+Footer
+-------------------------------------------*/
+#footer {
+  background-color: #F1FBFF;
+  padding: 120px 0 80px 0;
+  position: relative;
+}
+#footer .icon-leaf {
+  position: absolute;
+  top: -20%;
+}
+#footer .icon-leaf img {
+  height: 117px;
+  object-fit: cover;
+}
+#footer .flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+  margin-bottom: 65px;
+}
+#footer .flex .btn {
+  width: 256px;
+  height: 40px;
+  background-color: #333;
+  border-radius: 60px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: bold;
+  margin-right: 65px;
+}
+#footer .flex .btn img {
+  margin-left: 20px;
+}
+#footer .flex .info .title {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+#footer .flex .info .address {
+  font-size: 14px;
+  line-height: 2;
+}
+#footer .copyright {
+  font-size: 10px;
+  text-align: center;
+}
+
+/*-------------------------------------------
+SP
+-------------------------------------------*/
+@media screen and (max-width: 767px) {
+  /*-------------------------------------------
+  Header
+  -------------------------------------------*/
+  #header .mv .icon-honey-l {
+    width: 30%;
+  }
+  #header .mv .icon-honey-r {
+    width: 30%;
+  }
+  #header .logo {
+    width: 50%;
+    margin: 0 auto 30px auto;
+  }
+  #header .text {
+    width: 50%;
+  }
+  #header .since {
+    margin-bottom: 20px;
+  }
+
+  /*-------------------------------------------
+  Main
+  -------------------------------------------*/
+  .section-title .ja {
+    font-size: 20px;
+  }
+
+  /* Product */
+  #product .icon-honey-l {
+    width: 30%;
+    margin: -60px auto 0 auto;
+  }
+  #product .icon-leaf-l {
+    width: 40%;
+  }
+  #product .icon-leaf-r {
+    width: 40%;
+    margin: 0 0 0 auto;
+  }
+  #product .section-title {
+    margin: -40px 0 40px 0;
+  }
+  #product .content {
+    padding: 0;
+  }
+  #product .content .item,
+  #product .content .item:nth-child(even) {
+    flex-direction: column;
+  }
+  #product .content .item .img {
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+  #product .content .item:nth-child(odd) .img {
+    margin-right: 0;
+  }
+  #product .content .item:nth-child(even) .img {
+    margin-left: 0;
+  }
+  #product .content .item .detail .title {
+    margin-bottom: 15px;
+  }
+  #product .content .item .detail .description {
+    margin-bottom: 15px;
+  }
+
+  /* Recommendation */
+  #recommendation .icon-honey-r {
+    width: 30%;
+    margin: -120px auto 20px auto;
+  }
+  #recommendation .slider-recommendation .item:nth-child(1) {
+    margin-top: 0;
+  }
+  #recommendation .slider-recommendation .item:nth-child(2) {
+    margin-top: 0;
+  }
+  #recommendation .slider-recommendation .item:nth-child(3) {
+    margin-top: 0;
+  }
+  #recommendation .slider-recommendation {
+    width: 100%;
+    padding: 0;
+  }
+  #recommendation .slider-recommendation .item {
+    max-width: 100%;
+    margin-right: 0;
+    padding: 0 16px;
+  }
+
+  /* Parallax */
+  .parallax .bg-img {
+    padding-top: 400px;
+  }
+
+  /* Process */
+  #process {
+    padding-bottom: 0;
+  }
+  #process .icon-honey-l {
+    width: 30%;
+    margin: 0 auto 20px auto
+  }
+  #process .item,
+  #process .item:nth-child(even) {
+    flex-direction: column;
+  }
+  #process .item .img {
+    width: 100%;
+  }
+  #process .item .img img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+  #process .item:nth-child(odd) .img img {
+    border-radius: 0 100px 100px 0;
+    padding-right: 20px;
+  }
+  #process .item:nth-child(even) .img img {
+    border-radius: 100px 0 0 100px;
+    padding-left: 20px;
+  }
+  #process .item .text {
+    width: 100%;
+    margin-bottom: 40px;
+  }
+
+  /* Contact */
+  #contact {
+    padding-bottom: 80px;
+  }
+  #contact .icon-honey-r {
+    width: 30%;
+    margin: 0 auto 20px auto;
+  }
+  #contact .content dt {
+    width: 25%;
+  }
+  #contact .content dd {
+    width: 75%;
+  }
+
+  /*-------------------------------------------
+  Footer
+  -------------------------------------------*/
+  #footer {
+    padding: 80px 0 40px 0;
+  }
+  #footer .icon-leaf {
+    top: -7%;
+  }
+  #footer .icon-leaf img {
+    height: 46px;
+  }
+  #footer .flex {
+    flex-direction: column;
+  }
+  #footer .flex .btn {
+    margin: 0 auto 20px auto;
+  }
+}
